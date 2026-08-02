@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Webhook Publisher",
+        "description": "Send a lightweight webhook ping to a service whenever a watched entity's state changes, and/or forward raw Home Assistant events verbatim.",
+        "data": {
+          "base_url": "Server address (e.g. 192.168.1.50:8090)",
+          "token": "Shared token (optional — leave blank unless your service checks one)",
+          "domains": "Domains to publish",
+          "events": "Raw events to forward"
+        }
+      },
+      "endpoints": {
+        "title": "Endpoint paths",
+        "description": "Enter the path each selected domain/event should be posted to — the address you entered is shown as a prefix, so you only need to type what comes after it. A sensible default is already filled in for each."
+      }
+    },
+    "error": {
+      "nothing_selected": "Select at least one domain or event"
+    }
+  }
+}
